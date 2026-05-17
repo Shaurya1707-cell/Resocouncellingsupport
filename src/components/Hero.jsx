@@ -1,4 +1,6 @@
 import { TELEGRAM_CONFIG } from '../config/telegram';
+import mmmutGate from '../assets/mmmut-gate.jpg';
+
 
 export default function Hero() {
   return (
@@ -53,8 +55,8 @@ export default function Hero() {
           
           <div className="relative overflow-hidden rounded-3xl border border-white/15 shadow-2xl bg-black">
             <img
-              src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?q=80&w=1200&auto=format&fit=crop"
-              alt="MMMUT Campus Life"
+              src={mmmutGate}
+              alt="MMMUT Entrance Gate"
               className="w-full h-auto object-cover transform hover:scale-105 transition-transform duration-700"
             />
           </div>
