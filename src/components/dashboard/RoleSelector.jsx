@@ -281,12 +281,12 @@ export default function RoleSelector({ onSelectRole }) {
                     onChange={(e) => setBranch(e.target.value)}
                     className="w-full bg-neutral-900 border border-white/10 rounded-xl pl-12 pr-5 py-4 text-white outline-none focus:border-indigo-500 focus:bg-white/10 transition-all text-sm appearance-none cursor-pointer"
                   >
-                    <option value="CSE">CSE</option>
-                    <option value="ECE">ECE</option>
-                    <option value="IT">IT</option>
-                    <option value="EE">EE</option>
-                    <option value="ME">ME</option>
-                    <option value="CE">CE</option>
+                    <option value="CSE" className="bg-neutral-900 text-white">CSE</option>
+                    <option value="ECE" className="bg-neutral-900 text-white">ECE</option>
+                    <option value="IT" className="bg-neutral-900 text-white">IT</option>
+                    <option value="EE" className="bg-neutral-900 text-white">EE</option>
+                    <option value="ME" className="bg-neutral-900 text-white">ME</option>
+                    <option value="CE" className="bg-neutral-900 text-white">CE</option>
                   </select>
                 </div>
               </div>

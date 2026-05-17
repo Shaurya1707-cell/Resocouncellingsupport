@@ -284,11 +284,11 @@ export default function Plans({ user, onPlanUnlocked }) {
                         onChange={(e) => setCategory(e.target.value)}
                         className="w-full bg-neutral-900 border border-white/10 rounded-xl px-5 py-4 text-white outline-none focus:border-indigo-500 focus:bg-white/10 transition-all text-sm appearance-none cursor-pointer"
                       >
-                        <option value="General">General (OP)</option>
-                        <option value="OBC">OBC-NCL</option>
-                        <option value="EWS">EWS</option>
-                        <option value="SC">SC</option>
-                        <option value="ST">ST</option>
+                        <option value="General" className="bg-neutral-900 text-white">General (OP)</option>
+                        <option value="OBC" className="bg-neutral-900 text-white">OBC-NCL</option>
+                        <option value="EWS" className="bg-neutral-900 text-white">EWS</option>
+                        <option value="SC" className="bg-neutral-900 text-white">SC</option>
+                        <option value="ST" className="bg-neutral-900 text-white">ST</option>
                       </select>
                     </div>
 
@@ -300,12 +300,12 @@ export default function Plans({ user, onPlanUnlocked }) {
                         onChange={(e) => setBranch(e.target.value)}
                         className="w-full bg-neutral-900 border border-white/10 rounded-xl px-5 py-4 text-white outline-none focus:border-indigo-500 focus:bg-white/10 transition-all text-sm appearance-none cursor-pointer"
                       >
-                        <option value="CSE">CSE (Computer Science)</option>
-                        <option value="ECE">ECE (Electronics & Comm)</option>
-                        <option value="IT">IT (Information Tech)</option>
-                        <option value="EE">EE (Electrical Eng)</option>
-                        <option value="ME">ME (Mechanical Eng)</option>
-                        <option value="CE">CE (Civil Eng)</option>
+                        <option value="CSE" className="bg-neutral-900 text-white">CSE (Computer Science)</option>
+                        <option value="ECE" className="bg-neutral-900 text-white">ECE (Electronics & Comm)</option>
+                        <option value="IT" className="bg-neutral-900 text-white">IT (Information Tech)</option>
+                        <option value="EE" className="bg-neutral-900 text-white">EE (Electrical Eng)</option>
+                        <option value="ME" className="bg-neutral-900 text-white">ME (Mechanical Eng)</option>
+                        <option value="CE" className="bg-neutral-900 text-white">CE (Civil Eng)</option>
                       </select>
                     </div>
                   </div>

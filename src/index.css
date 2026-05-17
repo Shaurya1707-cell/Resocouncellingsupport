@@ -1,6 +1,23 @@
 @import "tailwindcss";
 
 /* Custom Premium Styles */
+/* Custom dropdown styling for dark theme */
+select {
+  background-color: #1a1a1a; /* matches bg-neutral-900 */
+  color: #e5e5e5; /* light gray text */
+  border-color: rgba(255,255,255,0.1);
+}
+
+/* Ensure options inside select also use dark background and readable text */
+select option {
+  background-color: #1a1a1a;
+  color: #e5e5e5;
+}
+option {
+  background-color: #1a1a1a;
+  color: #e5e5e5;
+}
+
 @layer base {
   html {
     scroll-behavior: smooth;

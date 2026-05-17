@@ -443,9 +443,9 @@ export default function MentorView() {
                         onChange={(e) => setNewCallPlatform(e.target.value)}
                         className="w-full bg-neutral-900 border border-white/10 rounded-lg px-2 py-2 text-white outline-none focus:border-blue-500 text-xs appearance-none"
                       >
-                        <option value="Zoom Meet">Zoom Meet</option>
-                        <option value="Google Meet">Google Meet</option>
-                        <option value="WhatsApp Call">WhatsApp Call</option>
+                        <option value="Zoom Meet" className="bg-neutral-900 text-white">Zoom Meet</option>
+                        <option value="Google Meet" className="bg-neutral-900 text-white">Google Meet</option>
+                        <option value="WhatsApp Call" className="bg-neutral-900 text-white">WhatsApp Call</option>
                       </select>
                     </div>
                   </div>
